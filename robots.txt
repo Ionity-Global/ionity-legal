@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://compliance.ionity.co.za/sitemap.xml
