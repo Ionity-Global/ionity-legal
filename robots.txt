@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gdpr.ionity.co.za/sitemap.xml
